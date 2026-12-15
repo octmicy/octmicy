@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="120" viewBox="0 0 400 120" fill="none">
+
+<rect x="0.5" y="0.5" width="399" height="119" rx="14" fill="#2a2535" stroke="#403a52"/>
+<rect x="18" y="14" width="3.5" height="16" rx="1.75" fill="#ffc2d4"/>
+<text x="29" y="28" font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="15.5" font-weight="700" fill="#ffc2d4" text-anchor="start">✿ OriCampus</text>
+<text x="380" y="28" font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="11.5" font-weight="600" fill="#b9a7e0" text-anchor="end">★ 5  ·  Fork 0</text>
+<text x="24" y="56" font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="12.5" font-weight="400" fill="#cbbfe6" text-anchor="start">这是一个集成各种校园功能的软件</text>
+<circle cx="27" cy="99" r="4" fill="#A97BFF"/>
+<text x="37" y="103" font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="12" font-weight="600" fill="#cbbfe6" text-anchor="start">Kotlin</text>
+<text x="380" y="103" font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="11" font-weight="400" fill="#8d83a8" text-anchor="end">2026-11-29 更新</text>
+</svg>
