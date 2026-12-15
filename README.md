@@ -20,14 +20,14 @@
 <div align="center">
 <a href="https://github.com/octmicy/Mai_life">
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-rickstaa.vercel.app/api/pin/?username=octmicy&repo=Mai_life&bg_color=2a2535&title_color=ffc2d4&text_color=cbbfe6&border_color=403a52&icon_color=b9a7e0">
-<img alt="Mai_life" src="https://github-readme-stats-rickstaa.vercel.app/api/pin/?username=octmicy&repo=Mai_life&bg_color=fbf6ec&title_color=e8909c&text_color=6b5d4f&border_color=e9ddc7&icon_color=8a72b8">
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/octmicy/octmicy/output/cards/card-Mai_life-dark.svg">
+<img alt="Mai_life" src="https://raw.githubusercontent.com/octmicy/octmicy/output/cards/card-Mai_life.svg">
 </picture>
 </a>
 <a href="https://github.com/octmicy/OriCampus">
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-rickstaa.vercel.app/api/pin/?username=octmicy&repo=OriCampus&bg_color=2a2535&title_color=ffc2d4&text_color=cbbfe6&border_color=403a52&icon_color=b9a7e0">
-<img alt="OriCampus" src="https://github-readme-stats-rickstaa.vercel.app/api/pin/?username=octmicy&repo=OriCampus&bg_color=fbf6ec&title_color=e8909c&text_color=6b5d4f&border_color=e9ddc7&icon_color=8a72b8">
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/octmicy/octmicy/output/cards/card-OriCampus-dark.svg">
+<img alt="OriCampus" src="https://raw.githubusercontent.com/octmicy/octmicy/output/cards/card-OriCampus.svg">
 </picture>
 </a>
 </div>
@@ -36,12 +36,12 @@
 
 <div align="center">
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-rickstaa.vercel.app/api?username=octmicy&show_icons=true&include_all_commits=true&count_private=true&bg_color=2a2535&title_color=ffc2d4&text_color=cbbfe6&icon_color=b9a7e0&border_color=403a52">
-<img alt="时栖的 GitHub 统计" src="https://github-readme-stats-rickstaa.vercel.app/api?username=octmicy&show_icons=true&include_all_commits=true&count_private=true&bg_color=fbf6ec&title_color=e8909c&text_color=6b5d4f&icon_color=8a72b8&border_color=e9ddc7">
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/octmicy/octmicy/output/cards/stats-dark.svg">
+<img alt="时栖的 GitHub 统计" src="https://raw.githubusercontent.com/octmicy/octmicy/output/cards/stats.svg">
 </picture>
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-rickstaa.vercel.app/api/top-langs/?username=octmicy&layout=compact&langs_count=6&bg_color=2a2535&title_color=ffc2d4&text_color=cbbfe6&border_color=403a52&hide_border=true">
-<img alt="常用语言" src="https://github-readme-stats-rickstaa.vercel.app/api/top-langs/?username=octmicy&layout=compact&langs_count=6&bg_color=fbf6ec&title_color=e8909c&text_color=6b5d4f&border_color=e9ddc7&hide_border=true">
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/octmicy/octmicy/output/cards/langs-dark.svg">
+<img alt="常用语言" src="https://raw.githubusercontent.com/octmicy/octmicy/output/cards/langs.svg">
 </picture>
 </div>
 
