@@ -5,21 +5,21 @@
 <text x="29" y="28" font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="15.5" font-weight="700" fill="#ffc2d4" text-anchor="start">✿ 常用语言</text>
 <line x1="20" y1="42" x2="380" y2="42" stroke="#403a52" stroke-width="1" stroke-dasharray="3 5"/>
 <text x="24" y="64" font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="12.5" font-weight="600" fill="#cbbfe6" text-anchor="start">Python</text>
-<text x="376" y="64" font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="11.5" font-weight="400" fill="#8d83a8" text-anchor="end">58.4%</text>
+<text x="376" y="64" font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="11.5" font-weight="400" fill="#8d83a8" text-anchor="end">57.0%</text>
 <rect x="24" y="71" width="352" height="6" rx="3" fill="#3a3450"/>
-<rect x="24" y="71" width="205.7" height="6" rx="3" fill="#3572A5"/>
+<rect x="24" y="71" width="200.5" height="6" rx="3" fill="#3572A5"/>
 <text x="24" y="93" font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="12.5" font-weight="600" fill="#cbbfe6" text-anchor="start">Kotlin</text>
-<text x="376" y="93" font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="11.5" font-weight="400" fill="#8d83a8" text-anchor="end">29.3%</text>
+<text x="376" y="93" font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="11.5" font-weight="400" fill="#8d83a8" text-anchor="end">31.1%</text>
 <rect x="24" y="100" width="352" height="6" rx="3" fill="#3a3450"/>
-<rect x="24" y="100" width="103.2" height="6" rx="3" fill="#A97BFF"/>
+<rect x="24" y="100" width="109.5" height="6" rx="3" fill="#A97BFF"/>
 <text x="24" y="122" font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="12.5" font-weight="600" fill="#cbbfe6" text-anchor="start">HTML</text>
-<text x="376" y="122" font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="11.5" font-weight="400" fill="#8d83a8" text-anchor="end">8.0%</text>
+<text x="376" y="122" font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="11.5" font-weight="400" fill="#8d83a8" text-anchor="end">7.8%</text>
 <rect x="24" y="129" width="352" height="6" rx="3" fill="#3a3450"/>
-<rect x="24" y="129" width="28.3" height="6" rx="3" fill="#e34c26"/>
+<rect x="24" y="129" width="27.6" height="6" rx="3" fill="#e34c26"/>
 <text x="24" y="151" font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="12.5" font-weight="600" fill="#cbbfe6" text-anchor="start">C#</text>
-<text x="376" y="151" font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="11.5" font-weight="400" fill="#8d83a8" text-anchor="end">4.2%</text>
+<text x="376" y="151" font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="11.5" font-weight="400" fill="#8d83a8" text-anchor="end">4.1%</text>
 <rect x="24" y="158" width="352" height="6" rx="3" fill="#3a3450"/>
-<rect x="24" y="158" width="14.7" height="6" rx="3" fill="#7355dd"/>
+<rect x="24" y="158" width="14.4" height="6" rx="3" fill="#7355dd"/>
 <text x="24" y="180" font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="12.5" font-weight="600" fill="#cbbfe6" text-anchor="start">Batchfile</text>
 <text x="376" y="180" font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="11.5" font-weight="400" fill="#8d83a8" text-anchor="end">&lt;0.1%</text>
 <rect x="24" y="187" width="352" height="6" rx="3" fill="#3a3450"/>
